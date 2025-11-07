@@ -4,9 +4,9 @@
 Soy un desarrollador apasionado por la tecnología, el código limpio y el aprendizaje continuo. Me interesa especialmente:
 
 - 🔧 Desarrollo web / backend y Frontend
-- 🌱 Aprendiendo actualmente: React, Typescript y MCPs.
-- 💬 Pregúntame sobre: Creacion de APIres desde Express con js o flask en py.
-- 🎯 Metas para este año: Seguir mejorando en mis conocimientios de Backend y tener una correcta implementación del Frontend con el fin de desempeñarme como Fullstack.
+- 🌱 Aprendiendo actualmente: Machine Learning, GO e implementación de MCPs.
+- 💬 Pregúntame sobre: Creacion de APIres desde Express con js o flask en py, manejo de Next.js.
+- 🎯 Metas para este año: Seguir mejorando en mis conocimientios de implementación de la inteligencia artifical ye los diferentes tipos de proyectos.
 
 ## 🛠️ Tecnologías y herramientas
 ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white)
