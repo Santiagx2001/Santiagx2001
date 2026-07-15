@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Santiago Salazar Becerra — Founder &amp; Full Stack Developer at ziro">
+  <!-- Tokens ziro: ink #1A1A1A, paper #F2F2F2, brand-red #E03B2E, cyan #4A939A -->
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1A1A1A"/>
+      <stop offset="100%" stop-color="#2A2A2A"/>
+    </linearGradient>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Rethink+Sans:wght@400;700&amp;display=swap');
+      .name { font: 700 64px 'Rethink Sans', system-ui, sans-serif; fill: #F2F2F2; letter-spacing: -1px; }
+      .role { font: 400 22px 'Rethink Sans', system-ui, sans-serif; fill: #F2F2F2; opacity: .85; }
+      .tag  { font: 700 18px 'Rethink Sans', system-ui, sans-serif; fill: #1A1A1A; letter-spacing: .5px; }
+      .mono { font: 400 14px 'JetBrains Mono', ui-monospace, monospace; fill: #4A939A; }
+    </style>
+  </defs>
+
+  <!-- Fondo -->
+  <rect width="1200" height="280" fill="url(#bg)"/>
+
+  <!-- Acentos geométricos: barra roja + diagonales cyan -->
+  <rect x="0" y="0" width="12" height="280" fill="#E03B2E"/>
+  <line x1="0" y1="280" x2="1200" y2="180" stroke="#4A939A" stroke-opacity=".18" stroke-width="2"/>
+  <line x1="0" y1="240" x2="1200" y2="140" stroke="#4A939A" stroke-opacity=".12" stroke-width="1"/>
+
+  <!-- Tag de marca arriba a la derecha -->
+  <rect x="1020" y="32" width="148" height="34" rx="4" fill="#E03B2E"/>
+  <text x="1094" y="55" text-anchor="middle" class="tag">made in ziro</text>
+
+  <!-- nombre grande -->
+  <text x="48" y="120" class="name">Santiago Salazar Becerra</text>
+
+  <!-- tagline editorial -->
+  <text x="48" y="170" class="role">Founder &amp; Full Stack Developer · software a la medida con IA</text>
+
+  <!-- mini-meta en mono -->
+  <text x="48" y="220" class="mono">Bogotá D.C., Colombia · 4 personas en ziro · IA · React · Next · Node · Python · Prisma</text>
+
+  <!-- binario sutil abajo a la derecha (leitmotif de marca) -->
+  <text x="1152" y="262" text-anchor="end" class="mono">0/1 · duality</text>
+
+  <!-- glifo esquina inferior izquierda: stack 1/0 -->
+  <g transform="translate(48,250)">
+    <rect x="0" y="0" width="6" height="6" fill="#E03B2E"/>
+    <rect x="10" y="0" width="6" height="6" fill="#F2F2F2"/>
+  </g>
+</svg>
